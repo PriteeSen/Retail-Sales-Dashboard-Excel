@@ -42,7 +42,7 @@ The dashboard provides insights into revenue, units sold, regional performance, 
 6. Dashboard Development
 7. Data Visualization and Insights
 ## Dashboard Preview
-![Retail Sales Dashboard](Images/Retail_Sales_Dashboard_Preview.png)
+![Retail Sales Dashboard Preview](Retail_Sales_Dashboard_Preview.png)
 ## Key Insights
 - The dashboard tracks retail sales performance across three years (2022–2024).
 - Revenue trends can be compared month by month.
@@ -51,8 +51,8 @@ The dashboard provides insights into revenue, units sold, regional performance, 
 - Retail, E-commerce, and Discount channels contribute to revenue.
 - Promotional and non-promotional performance can be compared across months.
 ## Project Files
-- `Dashboard/Retail_Sales_Dashboard.xlsx` – Interactive Excel dashboard.
-- `Images/Retail_Sales_Dashboard_Preview.png` – Dashboard screenshot.
+- [Interactive Excel Dashboard](Retail_Sales_Dashboard.xlsx)
+- [Dashboard Preview](Retail_Sales_Dashboard_Preview.png)
 ## Conclusion
 This project demonstrates the use of Microsoft Excel for data cleaning, analysis, visualization, and interactive dashboard creation. It helps transform raw retail sales data into meaningful business insights.
 
